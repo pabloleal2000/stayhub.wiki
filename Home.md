@@ -1,1 +1,1 @@
-![StayHub imagem](stayhub/StayHub.png)
+![StayHub imagem](StayHub.png)
