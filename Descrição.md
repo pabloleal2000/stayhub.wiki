@@ -1,0 +1,2 @@
+A StayHub conecta viajantes a anfitriões que oferecem acomodações confortáveis em todo o Brasil. Com uma variedade de opções, desde quartos individuais até casas inteiras, ajudamos os viajantes a encontrar o lugar perfeito para se hospedar, enquanto oferecemos aos anfitriões a oportunidade de compartilhar seus espaços de forma fácil e segura. 
+Na StayHub, facilitamos sua busca por hospedagem, para que você possa se concentrar no que realmente importa: aproveitar sua viagem.
